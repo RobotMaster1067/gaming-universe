@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gaming Universe</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#2563eb,#7c3aed);
+      padding:80px 20px;
+      text-align:center;
+      box-shadow:0 4px 20px rgba(0,0,0,0.3);
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:15px;
+    }
+
+    header p{
+      font-size:1.2rem;
+      max-width:700px;
+      margin:auto;
+      opacity:0.95;
+    }
+
+    nav{
+      background:#111827;
+      padding:15px;
+      text-align:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#60a5fa;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    .section{
+      background:#1e293b;
+      margin-bottom:35px;
+      padding:35px;
+      border-radius:18px;
+      transition:transform 0.3s, box-shadow 0.3s;
+    }
+
+    .section:hover{
+      transform:translateY(-5px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.35);
+    }
+
+    .section h2{
+      color:#60a5fa;
+      margin-bottom:15px;
+      font-size:2rem;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:25px;
+    }
+
+    .card{
+      background:#0f172a;
+      padding:20px;
+      border-radius:15px;
+      border:1px solid #334155;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      background:#172554;
+      transform:scale(1.03);
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#93c5fd;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px 22px;
+      border:none;
+      border-radius:10px;
+      background:#2563eb;
+      color:white;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1d4ed8;
+    }
+
+    .counter-box{
+      margin-top:20px;
+      background:#111827;
+      padding:20px;
+      border-radius:15px;
+      text-align:center;
+    }
+
+    .counter{
+      font-size:2.5rem;
+      margin:15px 0;
+      color:#60a5fa;
+    }
+
+    footer{
+      background:#111827;
+      text-align:center;
+      padding:25px;
+      margin-top:40px;
+      color:#94a3b8;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.2rem;
+      }
+
+      .section{
+        padding:25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Gaming Universe</h1>
+    <p>
+      Explore the world of video games, from competitive esports to immersive open-world adventures.
+      Discover how gaming continues to shape entertainment and technology.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#history">History</a>
+    <a href="#genres">Genres</a>
+    <a href="#esports">Esports</a>
+    <a href="#interactive">Interactive</a>
+  </nav>
+
+  <div class="container">
+
+    <section class="section" id="history">
+      <h2>The Evolution of Video Games</h2>
+      <p>
+        Video games began as simple arcade experiences in the 1970s and evolved into massive,
+        cinematic adventures with realistic graphics and online multiplayer gameplay.
+        Early classics like Pac-Man and Space Invaders helped launch the gaming industry,
+        while modern games use advanced engines, AI, and virtual reality technology.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>1970s Arcade Era</h3>
+          <p>Arcade cabinets became popular worldwide and introduced competitive high scores.</p>
+        </div>
+
+        <div class="card">
+          <h3>1990s Console Boom</h3>
+          <p>Consoles like the PlayStation and Nintendo 64 transformed home gaming.</p>
+        </div>
+
+        <div class="card">
+          <h3>Modern Gaming</h3>
+          <p>Today’s games feature online worlds, ray tracing, and realistic storytelling.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="genres">
+      <h2>Popular Game Genres</h2>
+      <p>
+        Video games come in many styles, each offering unique gameplay experiences.
+        Different genres attract different types of players around the world.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Action Games</h3>
+          <p>Fast-paced gameplay focused on combat, movement, and reflexes.</p>
+        </div>
+
+        <div class="card">
+          <h3>Role-Playing Games</h3>
+          <p>Story-driven adventures where players level up characters and explore worlds.</p>
+        </div>
+
+        <div class="card">
+          <h3>Sports & Racing</h3>
+          <p>Competitive games that simulate real sports or high-speed racing action.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="esports">
+      <h2>The Rise of Esports</h2>
+      <p>
+        Esports has become a global phenomenon with professional teams, million-dollar tournaments,
+        and millions of online viewers. Competitive games like shooters, strategy games,
+        and battle royales dominate streaming platforms and live events.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Professional Teams</h3>
+          <p>Players train daily and compete internationally for championships.</p>
+        </div>
+
+        <div class="card">
+          <h3>Streaming Culture</h3>
+          <p>Platforms like Twitch and YouTube Gaming connect players with audiences worldwide.</p>
+        </div>
+
+        <div class="card">
+          <h3>Global Events</h3>
+          <p>Major tournaments fill arenas and attract viewers from around the world.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interactive">
+      <h2>Interactive Gaming Counter</h2>
+      <p>
+        Click the button below to increase the gamer score counter.
+      </p>
+
+      <div class="counter-box">
+        <div class="counter" id="score">0</div>
+        <button class="btn" onclick="increaseScore()">
+          Increase Score
+        </button>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Gaming Universe | Designed with HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <script>
+    let score = 0;
+
+    function increaseScore() {
+      score++;
+      document.getElementById("score").textContent = score;
+
+      if(score === 10){
+        alert("Achievement Unlocked: Gaming Beginner!");
+      }
+
+      if(score === 25){
+        alert("Achievement Unlocked: Pro Gamer!");
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+<style>
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:red;
+    color:white;
+    line-height:1.6;
+  }
+</style>
+
+<section class="section" id="interactive">
+  <h2>Interactive Gaming Info</h2>
+
+  <div class="cards">
+
+    <div
+
+  <section class="section" id="more-info">
+  <h2>More Information About Gaming Universe</h2>
+
+  <p>
+    Gaming Universe is a website dedicated to exploring the exciting world of video games.
+    It shares information about gaming history, popular genres, esports, and modern gaming technology.
+    The goal of the website is to help visitors learn how games have evolved from classic arcade machines
+    into massive online experiences enjoyed by millions of players around the world.
+  </p>
+
+  <p>
+    Video games are more than entertainment. They also help people build teamwork,
+    problem-solving skills, creativity, and fast decision-making. Many modern games
+    include online multiplayer features that connect players globally through competition
+    and collaboration.
+  </p>
+
+  <p>
+    The gaming industry continues to grow every year with advancements in graphics,
+    virtual reality, artificial intelligence, and cloud gaming technology.
+  </p>
+
+  <section class="section" id="gaming-facts">
+  <h2>Facts About Gaming Universe</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Gaming Industry Growth</h3>
+      <p>
+        The video game industry is one of the largest entertainment industries in the world,
+        earning billions of dollars every year.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Online Multiplayer</h3>
+      <p>
+        Millions of players connect online daily to play competitive and cooperative games
+        with people around the world.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Esports Popularity</h3>
+      <p>
+        Professional gaming tournaments can fill large arenas and attract huge livestream audiences.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Game Development</h3>
+      <p>
+        Modern games are created using advanced game engines, animation, music, coding,
+        and artificial intelligence technology.
+      </p>
+    </div>
+
+  </div>
+</section>
+
